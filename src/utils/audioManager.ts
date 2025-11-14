@@ -126,6 +126,38 @@ class AudioManager {
     setTimeout(() => this.playTone(293.66, 0.6, 0.3), 600); // D
   }
 
+  // Alarm sounds
+  playAlarmSound() {
+    // Repeating beep pattern
+    this.playTone(880, 0.1, 0.4, 'square'); // High beep
+    setTimeout(() => this.playTone(880, 0.1, 0.4, 'square'), 200);
+  }
+
+  playDefuseSuccess() {
+    // Success tone for defusing alarm
+    this.playTone(1046.50, 0.15, 0.3); // C
+    setTimeout(() => this.playTone(1318.51, 0.2, 0.3), 100); // E
+  }
+
+  playSpeedBoost() {
+    // Whoosh sound for speed boost
+    const oscillator = this.audioContext.createOscillator();
+    const gainNode = this.audioContext.createGain();
+
+    oscillator.connect(gainNode);
+    gainNode.connect(this.masterVolume);
+
+    oscillator.type = 'sawtooth';
+    oscillator.frequency.setValueAtTime(200, this.audioContext.currentTime);
+    oscillator.frequency.exponentialRampToValueAtTime(800, this.audioContext.currentTime + 0.3);
+
+    gainNode.gain.setValueAtTime(0.4 * this.sfxVolume, this.audioContext.currentTime);
+    gainNode.gain.exponentialRampToValueAtTime(0.01, this.audioContext.currentTime + 0.3);
+
+    oscillator.start(this.audioContext.currentTime);
+    oscillator.stop(this.audioContext.currentTime + 0.3);
+  }
+
   // Background music (simple ambient loop)
   private backgroundMusicSource: OscillatorNode | null = null;
   private backgroundMusicGain: GainNode | null = null;

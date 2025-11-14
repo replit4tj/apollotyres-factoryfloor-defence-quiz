@@ -5,74 +5,107 @@
       "setName": "Basics Alpha",
       "questions": [
         {
+          "questionId": "1-1",
           "bayId": 1,
           "bayName": "Raw Material & Mixing",
+          "modelId": "F",
+          "modelName": "Mixer machine",
           "question": "What does FIFO stand for in material storage?",
           "options": ["Final Inspection For Orders", "First In First Out"],
           "correctIndex": 1
         },
         {
+          "questionId": "1-2",
           "bayId": 2,
           "bayName": "Extrusion",
+          "modelId": "E",
+          "modelName": "Tread extrusion line",
           "question": "What does SOP mean?",
           "options": ["Standard Operating Procedure", "Safety Observation Protocol"],
           "correctIndex": 0
         },
         {
+          "questionId": "1-3",
           "bayId": 3,
           "bayName": "Calendering",
+          "modelId": "J",
+          "modelName": "Three roll calender machine",
           "question": "What does PPE protect?",
           "options": ["Production equipment", "Personal safety"],
           "correctIndex": 1
         },
         {
+          "questionId": "1-4",
           "bayId": 4,
           "bayName": "Bead Winding",
+          "modelId": "B",
+          "modelName": "Bead winding machine",
           "question": "What does QMS stand for?",
           "options": ["Quality Management System", "Quick Machine Setup"],
           "correctIndex": 0
         },
         {
-          "bayId": 5,
-          "bayName": "Tyre Building",
-          "question": "What does OEE measure?",
-          "options": ["Operator efficiency", "Equipment effectiveness"],
-          "correctIndex": 1
-        },
-        {
+          "questionId": "1-5",
           "bayId": 6,
           "bayName": "Curing & Moulds",
+          "modelId": "G",
+          "modelName": "Tyre curing press",
+          "question": "What does OEE measure?",
+          "options": ["Operator efficiency", "Equipment effectiveness"],
+          "correctIndex": 1,
+          "note": "Originally Bay 5 (Tyre Building), remapped to Bay 6 due to no 3D model for Bay 5"
+        },
+        {
+          "questionId": "1-6",
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "modelId": "D",
+          "modelName": "Split tyre mould cleaning",
           "question": "What does SPC help control?",
           "options": ["Process variation", "Speed of production"],
           "correctIndex": 0
         },
         {
+          "questionId": "1-7",
           "bayId": 7,
           "bayName": "Visual Inspection",
+          "modelId": "H",
+          "modelName": "Tyre visual inspection cell",
           "question": "What does NCR report?",
           "options": ["New customer requirements", "Non-conformance"],
           "correctIndex": 1
         },
         {
+          "questionId": "1-8",
           "bayId": 8,
           "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "A",
+          "modelName": "Tyre X-ray inspection chamber",
           "question": "What does CTQ identify?",
           "options": ["Critical to Quality features", "Current testing quotas"],
           "correctIndex": 0
         },
         {
-          "bayId": 9,
-          "bayName": "Warehouse & Dispatch",
+          "questionId": "1-9",
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "modelId": "I",
+          "modelName": "Material intake station",
           "question": "What does JIT reduce?",
           "options": ["Job training time", "Inventory holding"],
-          "correctIndex": 1
+          "correctIndex": 1,
+          "note": "Originally Bay 9 (Warehouse & Dispatch), remapped to Bay 1 due to no 3D model for Bay 9"
         },
         {
-          "bayId": 10,
-          "bayName": "Control Room & QMS",
+          "questionId": "1-10",
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "C",
+          "modelName": "Tyre uniformity checking machine",
           "question": "What does IATF govern?",
           "options": ["Automotive quality standards", "Internal audit frequency"],
-          "correctIndex": 0
+          "correctIndex": 0,
+          "note": "Originally Bay 10 (Control Room & QMS), remapped to Bay 8 due to no 3D model for Bay 10"
         }
       ]
     },
@@ -81,74 +114,107 @@
       "setName": "Basics Beta",
       "questions": [
         {
+          "questionId": "2-1",
           "bayId": 1,
           "bayName": "Raw Material & Mixing",
+          "modelId": "N",
+          "modelName": "Material intake station",
           "question": "What does 5S improve in the workspace?",
           "options": ["Speed of suppliers", "Organization and safety"],
           "correctIndex": 1
         },
         {
+          "questionId": "2-2",
           "bayId": 2,
           "bayName": "Extrusion",
+          "modelId": "E",
+          "modelName": "Tread extrusion line",
           "question": "What does TPM focus on?",
           "options": ["Machine maintenance", "Time per mould"],
           "correctIndex": 0
         },
         {
+          "questionId": "2-3",
           "bayId": 3,
           "bayName": "Calendering",
+          "modelId": "J",
+          "modelName": "Three roll calender machine",
           "question": "What does KPI track?",
           "options": ["Knowledge per individual", "Performance indicators"],
           "correctIndex": 1
         },
         {
+          "questionId": "2-4",
           "bayId": 4,
           "bayName": "Bead Winding",
+          "modelId": "K",
+          "modelName": "Bead winding machine",
           "question": "What does CAPA address?",
           "options": ["Corrective actions", "Capacity planning"],
           "correctIndex": 0
         },
         {
-          "bayId": 5,
-          "bayName": "Tyre Building",
-          "question": "What does MSA validate?",
-          "options": ["Material stock availability", "Measurement systems"],
-          "correctIndex": 1
-        },
-        {
+          "questionId": "2-5",
           "bayId": 6,
           "bayName": "Curing & Moulds",
+          "modelId": "L",
+          "modelName": "Tyre curing press",
+          "question": "What does MSA validate?",
+          "options": ["Material stock availability", "Measurement systems"],
+          "correctIndex": 1,
+          "note": "Originally Bay 5 (Tyre Building), remapped to Bay 6 due to no 3D model for Bay 5"
+        },
+        {
+          "questionId": "2-6",
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "modelId": "G",
+          "modelName": "Tyre curing press",
           "question": "What does FMEA prevent?",
           "options": ["Potential failures", "Frequent machine errors"],
           "correctIndex": 0
         },
         {
+          "questionId": "2-7",
           "bayId": 7,
           "bayName": "Visual Inspection",
+          "modelId": "P",
+          "modelName": "Tyre visual inspection cell",
           "question": "What does RCA identify?",
           "options": ["Recent complaints", "Root causes"],
           "correctIndex": 1
         },
         {
+          "questionId": "2-8",
           "bayId": 8,
           "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "O",
+          "modelName": "Tyre X-ray inspection chamber",
           "question": "What does PPAP approve?",
           "options": ["Production parts", "Plant performance"],
           "correctIndex": 0
         },
         {
-          "bayId": 9,
-          "bayName": "Warehouse & Dispatch",
+          "questionId": "2-9",
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "modelId": "F",
+          "modelName": "Mixer machine",
           "question": "What does ERP manage?",
           "options": ["Emergency response plans", "Enterprise resources"],
-          "correctIndex": 1
+          "correctIndex": 1,
+          "note": "Originally Bay 9 (Warehouse & Dispatch), remapped to Bay 1 due to no 3D model for Bay 9"
         },
         {
-          "bayId": 10,
-          "bayName": "Control Room & QMS",
+          "questionId": "2-10",
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "M",
+          "modelName": "Tyre uniformity checking machine",
           "question": "What does APQP plan for?",
           "options": ["Advanced product quality", "Annual production quotas"],
-          "correctIndex": 0
+          "correctIndex": 0,
+          "note": "Originally Bay 10 (Control Room & QMS), remapped to Bay 8 due to no 3D model for Bay 10"
         }
       ]
     },
@@ -157,74 +223,107 @@
       "setName": "Basics Gamma",
       "questions": [
         {
+          "questionId": "3-1",
           "bayId": 1,
           "bayName": "Raw Material & Mixing",
+          "modelId": "I",
+          "modelName": "Material intake station",
           "question": "What does BOM list?",
           "options": ["Batch order method", "Bill of materials"],
           "correctIndex": 1
         },
         {
+          "questionId": "3-2",
           "bayId": 2,
           "bayName": "Extrusion",
+          "modelId": "E",
+          "modelName": "Tread extrusion line",
           "question": "What does WIP represent?",
           "options": ["Work in progress", "Weekly inspection point"],
           "correctIndex": 0
         },
         {
+          "questionId": "3-3",
           "bayId": 3,
           "bayName": "Calendering",
+          "modelId": "J",
+          "modelName": "Three roll calender machine",
           "question": "What does DOE optimize?",
           "options": ["Daily output efficiency", "Design of experiments"],
           "correctIndex": 1
         },
         {
+          "questionId": "3-4",
           "bayId": 4,
           "bayName": "Bead Winding",
+          "modelId": "B",
+          "modelName": "Bead winding machine",
           "question": "What does GMP ensure?",
           "options": ["Good manufacturing practices", "General maintenance procedures"],
           "correctIndex": 0
         },
         {
-          "bayId": 5,
-          "bayName": "Tyre Building",
-          "question": "What does FTY measure?",
-          "options": ["Factory throughput yearly", "First time yield"],
-          "correctIndex": 1
-        },
-        {
+          "questionId": "3-5",
           "bayId": 6,
           "bayName": "Curing & Moulds",
+          "modelId": "D",
+          "modelName": "Split tyre mould cleaning",
+          "question": "What does FTY measure?",
+          "options": ["Factory throughput yearly", "First time yield"],
+          "correctIndex": 1,
+          "note": "Originally Bay 5 (Tyre Building), remapped to Bay 6 due to no 3D model for Bay 5"
+        },
+        {
+          "questionId": "3-6",
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "modelId": "L",
+          "modelName": "Tyre curing press",
           "question": "What does CPK indicate?",
           "options": ["Process capability", "Curing pressure kilowatts"],
           "correctIndex": 0
         },
         {
+          "questionId": "3-7",
           "bayId": 7,
           "bayName": "Visual Inspection",
+          "modelId": "H",
+          "modelName": "Tyre visual inspection cell",
           "question": "What does AQL define?",
           "options": ["Advanced quality learning", "Acceptable quality level"],
           "correctIndex": 1
         },
         {
+          "questionId": "3-8",
           "bayId": 8,
           "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "C",
+          "modelName": "Tyre uniformity checking machine",
           "question": "What does NDT stand for?",
           "options": ["Non-destructive testing", "New data tracking"],
           "correctIndex": 0
         },
         {
-          "bayId": 9,
-          "bayName": "Warehouse & Dispatch",
+          "questionId": "3-9",
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "modelId": "N",
+          "modelName": "Material intake station",
           "question": "What does SKU identify?",
           "options": ["Safety knowledge upgrade", "Stock keeping unit"],
-          "correctIndex": 1
+          "correctIndex": 1,
+          "note": "Originally Bay 9 (Warehouse & Dispatch), remapped to Bay 1 due to no 3D model for Bay 9"
         },
         {
-          "bayId": 10,
-          "bayName": "Control Room & QMS",
+          "questionId": "3-10",
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "A",
+          "modelName": "Tyre X-ray inspection chamber",
           "question": "What does ISO certify?",
           "options": ["Quality standards", "Internal safety operations"],
-          "correctIndex": 0
+          "correctIndex": 0,
+          "note": "Originally Bay 10 (Control Room & QMS), remapped to Bay 8 due to no 3D model for Bay 10"
         }
       ]
     },
@@ -233,74 +332,107 @@
       "setName": "Basics Delta",
       "questions": [
         {
+          "questionId": "4-1",
           "bayId": 1,
           "bayName": "Raw Material & Mixing",
+          "modelId": "F",
+          "modelName": "Mixer machine",
           "question": "What does MRO supply?",
           "options": ["Monthly raw orders", "Maintenance materials"],
           "correctIndex": 1
         },
         {
+          "questionId": "4-2",
           "bayId": 2,
           "bayName": "Extrusion",
+          "modelId": "E",
+          "modelName": "Tread extrusion line",
           "question": "What does SMED reduce?",
           "options": ["Setup time", "Safety management errors"],
           "correctIndex": 0
         },
         {
+          "questionId": "4-3",
           "bayId": 3,
           "bayName": "Calendering",
+          "modelId": "J",
+          "modelName": "Three roll calender machine",
           "question": "What does VSM visualize?",
           "options": ["Visual safety map", "Value stream"],
           "correctIndex": 1
         },
         {
+          "questionId": "4-4",
           "bayId": 4,
           "bayName": "Bead Winding",
+          "modelId": "K",
+          "modelName": "Bead winding machine",
           "question": "What does Poka-Yoke prevent?",
           "options": ["Errors", "Power outages"],
           "correctIndex": 0
         },
         {
-          "bayId": 5,
-          "bayName": "Tyre Building",
-          "question": "What does Kaizen promote?",
-          "options": ["Key inventory zones", "Continuous improvement"],
-          "correctIndex": 1
-        },
-        {
+          "questionId": "4-5",
           "bayId": 6,
           "bayName": "Curing & Moulds",
+          "modelId": "G",
+          "modelName": "Tyre curing press",
+          "question": "What does Kaizen promote?",
+          "options": ["Key inventory zones", "Continuous improvement"],
+          "correctIndex": 1,
+          "note": "Originally Bay 5 (Tyre Building), remapped to Bay 6 due to no 3D model for Bay 5"
+        },
+        {
+          "questionId": "4-6",
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "modelId": "D",
+          "modelName": "Split tyre mould cleaning",
           "question": "What does HMI enable?",
           "options": ["Human machine interface", "Heat management indicator"],
           "correctIndex": 0
         },
         {
+          "questionId": "4-7",
           "bayId": 7,
           "bayName": "Visual Inspection",
+          "modelId": "P",
+          "modelName": "Tyre visual inspection cell",
           "question": "What does UAT verify?",
           "options": ["Uniformity assessment test", "User acceptance"],
           "correctIndex": 1
         },
         {
+          "questionId": "4-8",
           "bayId": 8,
           "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "M",
+          "modelName": "Tyre uniformity checking machine",
           "question": "What does COA certify?",
           "options": ["Certificate of analysis", "Critical operation alert"],
           "correctIndex": 0
         },
         {
-          "bayId": 9,
-          "bayName": "Warehouse & Dispatch",
+          "questionId": "4-9",
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "modelId": "I",
+          "modelName": "Material intake station",
           "question": "What does LTL shipping use?",
           "options": ["Local transport line", "Less than truckload"],
-          "correctIndex": 1
+          "correctIndex": 1,
+          "note": "Originally Bay 9 (Warehouse & Dispatch), remapped to Bay 1 due to no 3D model for Bay 9"
         },
         {
-          "bayId": 10,
-          "bayName": "Control Room & QMS",
+          "questionId": "4-10",
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "O",
+          "modelName": "Tyre X-ray inspection chamber",
           "question": "What does KRA define?",
           "options": ["Key result areas", "Knowledge record archive"],
-          "correctIndex": 0
+          "correctIndex": 0,
+          "note": "Originally Bay 10 (Control Room & QMS), remapped to Bay 8 due to no 3D model for Bay 10"
         }
       ]
     },
@@ -309,76 +441,133 @@
       "setName": "Basics Epsilon",
       "questions": [
         {
+          "questionId": "5-1",
           "bayId": 1,
           "bayName": "Raw Material & Mixing",
+          "modelId": "N",
+          "modelName": "Material intake station",
           "question": "What does ABC categorize?",
           "options": ["Annual batch count", "Inventory importance"],
           "correctIndex": 1
         },
         {
+          "questionId": "5-2",
           "bayId": 2,
           "bayName": "Extrusion",
+          "modelId": "E",
+          "modelName": "Tread extrusion line",
           "question": "What does MTD track?",
           "options": ["Month to date", "Machine temperature data"],
           "correctIndex": 0
         },
         {
+          "questionId": "5-3",
           "bayId": 3,
           "bayName": "Calendering",
+          "modelId": "J",
+          "modelName": "Three roll calender machine",
           "question": "What does TQM aim for?",
           "options": ["Technical qualification metric", "Total quality management"],
           "correctIndex": 1
         },
         {
+          "questionId": "5-4",
           "bayId": 4,
           "bayName": "Bead Winding",
+          "modelId": "B",
+          "modelName": "Bead winding machine",
           "question": "What does WCM achieve?",
           "options": ["World class manufacturing", "Wire control method"],
           "correctIndex": 0
         },
         {
-          "bayId": 5,
-          "bayName": "Tyre Building",
-          "question": "What does GT measure?",
-          "options": ["General throughput", "Green tyre quality"],
-          "correctIndex": 1
-        },
-        {
+          "questionId": "5-5",
           "bayId": 6,
           "bayName": "Curing & Moulds",
+          "modelId": "L",
+          "modelName": "Tyre curing press",
+          "question": "What does GT measure?",
+          "options": ["General throughput", "Green tyre quality"],
+          "correctIndex": 1,
+          "note": "Originally Bay 5 (Tyre Building), remapped to Bay 6 due to no 3D model for Bay 5"
+        },
+        {
+          "questionId": "5-6",
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "modelId": "G",
+          "modelName": "Tyre curing press",
           "question": "What does CNC control?",
           "options": ["Computer numerical machines", "Curing node capacity"],
           "correctIndex": 0
         },
         {
+          "questionId": "5-7",
           "bayId": 7,
           "bayName": "Visual Inspection",
+          "modelId": "H",
+          "modelName": "Tyre visual inspection cell",
           "question": "What does QC perform?",
           "options": ["Quick counting", "Quality control checks"],
           "correctIndex": 1
         },
         {
+          "questionId": "5-8",
           "bayId": 8,
           "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "O",
+          "modelName": "Tyre X-ray inspection chamber",
           "question": "What does UT use?",
           "options": ["Ultrasonic testing", "Uniformity threshold"],
           "correctIndex": 0
         },
         {
-          "bayId": 9,
-          "bayName": "Warehouse & Dispatch",
+          "questionId": "5-9",
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "modelId": "F",
+          "modelName": "Mixer machine",
           "question": "What does WMS manage?",
           "options": ["Weekly material schedule", "Warehouse operations"],
-          "correctIndex": 1
+          "correctIndex": 1,
+          "note": "Originally Bay 9 (Warehouse & Dispatch), remapped to Bay 1 due to no 3D model for Bay 9"
         },
         {
-          "bayId": 10,
-          "bayName": "Control Room & QMS",
+          "questionId": "5-10",
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "modelId": "C",
+          "modelName": "Tyre uniformity checking machine",
           "question": "What does PDCA cycle through?",
           "options": ["Plan Do Check Act", "Production data collection analysis"],
-          "correctIndex": 0
+          "correctIndex": 0,
+          "note": "Originally Bay 10 (Control Room & QMS), remapped to Bay 8 due to no 3D model for Bay 10"
         }
       ]
     }
-  ]
+  ],
+  "modelMapping": {
+    "A": { "name": "Tyre X-ray inspection chamber", "bay": 8 },
+    "B": { "name": "Bead winding machine", "bay": 4 },
+    "C": { "name": "Tyre uniformity checking machine", "bay": 8 },
+    "D": { "name": "Split tyre mould cleaning", "bay": 6 },
+    "E": { "name": "Tread extrusion line", "bay": 2 },
+    "F": { "name": "Mixer machine", "bay": 1 },
+    "G": { "name": "Tyre curing press", "bay": 6 },
+    "H": { "name": "Tyre visual inspection cell", "bay": 7 },
+    "I": { "name": "Material intake station", "bay": 1 },
+    "J": { "name": "Three roll calender machine", "bay": 3 },
+    "K": { "name": "Bead winding machine", "bay": 4 },
+    "L": { "name": "Tyre curing press", "bay": 6 },
+    "M": { "name": "Tyre uniformity checking machine", "bay": 8 },
+    "N": { "name": "Material intake station", "bay": 1 },
+    "O": { "name": "Tyre X-ray inspection chamber", "bay": 8 },
+    "P": { "name": "Tyre visual inspection cell", "bay": 7 }
+  },
+  "notes": {
+    "remapping": "Questions from Bay 5, 9, and 10 have been redistributed to available 3D model locations",
+    "bay5_remapped_to": "Bay 6 (Curing & Moulds)",
+    "bay9_remapped_to": "Bay 1 (Raw Material & Mixing)",
+    "bay10_remapped_to": "Bay 8 (X-Ray & Uniformity Lab)"
+  }
 }

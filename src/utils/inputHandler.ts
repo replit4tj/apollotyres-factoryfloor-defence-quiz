@@ -8,6 +8,8 @@ export interface InputState {
   shoot: boolean;
   pause: boolean;
   confirm: boolean;
+  defuse: boolean; // F key to defuse alarms
+  speedBoost: boolean; // Shift key for speed boost
 }
 
 class InputHandler {
@@ -17,6 +19,8 @@ class InputHandler {
   private shootPressed = false;
   private pausePressed = false;
   private confirmPressed = false;
+  private defusePressed = false;
+  private speedBoostPressed = false;
 
   constructor() {
     this.setupKeyboardListeners();
@@ -140,6 +144,28 @@ class InputHandler {
       this.confirmPressed = false;
     }
 
+    // Defuse from keyboard (F key) or gamepad (X button / button 2)
+    const defuseKey = this.keys.has('KeyF');
+    const defuseGamepad = gamepad ? gamepad.buttons[2]?.pressed : false;
+    const defuse = (defuseKey || defuseGamepad) && !this.defusePressed;
+
+    if (defuseKey || defuseGamepad) {
+      this.defusePressed = true;
+    } else {
+      this.defusePressed = false;
+    }
+
+    // Speed boost from keyboard (Shift key) or gamepad (L1 / button 4)
+    const speedBoostKey = this.keys.has('ShiftLeft') || this.keys.has('ShiftRight');
+    const speedBoostGamepad = gamepad ? gamepad.buttons[4]?.pressed : false;
+    const speedBoost = (speedBoostKey || speedBoostGamepad) && !this.speedBoostPressed;
+
+    if (speedBoostKey || speedBoostGamepad) {
+      this.speedBoostPressed = true;
+    } else {
+      this.speedBoostPressed = false;
+    }
+
     // Reset mouse movement after reading
     this.mouseMovement.x = 0;
     this.mouseMovement.y = 0;
@@ -153,7 +179,9 @@ class InputHandler {
       rotateY,
       shoot,
       pause,
-      confirm
+      confirm,
+      defuse,
+      speedBoost
     };
   }
 
