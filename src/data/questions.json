@@ -1,0 +1,384 @@
+{
+  "questionSets": [
+    {
+      "setId": 1,
+      "setName": "Basics Alpha",
+      "questions": [
+        {
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "question": "What does FIFO stand for in material storage?",
+          "options": ["Final Inspection For Orders", "First In First Out"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 2,
+          "bayName": "Extrusion",
+          "question": "What does SOP mean?",
+          "options": ["Standard Operating Procedure", "Safety Observation Protocol"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 3,
+          "bayName": "Calendering",
+          "question": "What does PPE protect?",
+          "options": ["Production equipment", "Personal safety"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 4,
+          "bayName": "Bead Winding",
+          "question": "What does QMS stand for?",
+          "options": ["Quality Management System", "Quick Machine Setup"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 5,
+          "bayName": "Tyre Building",
+          "question": "What does OEE measure?",
+          "options": ["Operator efficiency", "Equipment effectiveness"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "question": "What does SPC help control?",
+          "options": ["Process variation", "Speed of production"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 7,
+          "bayName": "Visual Inspection",
+          "question": "What does NCR report?",
+          "options": ["New customer requirements", "Non-conformance"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "question": "What does CTQ identify?",
+          "options": ["Critical to Quality features", "Current testing quotas"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 9,
+          "bayName": "Warehouse & Dispatch",
+          "question": "What does JIT reduce?",
+          "options": ["Job training time", "Inventory holding"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 10,
+          "bayName": "Control Room & QMS",
+          "question": "What does IATF govern?",
+          "options": ["Automotive quality standards", "Internal audit frequency"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "setId": 2,
+      "setName": "Basics Beta",
+      "questions": [
+        {
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "question": "What does 5S improve in the workspace?",
+          "options": ["Speed of suppliers", "Organization and safety"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 2,
+          "bayName": "Extrusion",
+          "question": "What does TPM focus on?",
+          "options": ["Machine maintenance", "Time per mould"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 3,
+          "bayName": "Calendering",
+          "question": "What does KPI track?",
+          "options": ["Knowledge per individual", "Performance indicators"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 4,
+          "bayName": "Bead Winding",
+          "question": "What does CAPA address?",
+          "options": ["Corrective actions", "Capacity planning"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 5,
+          "bayName": "Tyre Building",
+          "question": "What does MSA validate?",
+          "options": ["Material stock availability", "Measurement systems"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "question": "What does FMEA prevent?",
+          "options": ["Potential failures", "Frequent machine errors"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 7,
+          "bayName": "Visual Inspection",
+          "question": "What does RCA identify?",
+          "options": ["Recent complaints", "Root causes"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "question": "What does PPAP approve?",
+          "options": ["Production parts", "Plant performance"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 9,
+          "bayName": "Warehouse & Dispatch",
+          "question": "What does ERP manage?",
+          "options": ["Emergency response plans", "Enterprise resources"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 10,
+          "bayName": "Control Room & QMS",
+          "question": "What does APQP plan for?",
+          "options": ["Advanced product quality", "Annual production quotas"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "setId": 3,
+      "setName": "Basics Gamma",
+      "questions": [
+        {
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "question": "What does BOM list?",
+          "options": ["Batch order method", "Bill of materials"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 2,
+          "bayName": "Extrusion",
+          "question": "What does WIP represent?",
+          "options": ["Work in progress", "Weekly inspection point"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 3,
+          "bayName": "Calendering",
+          "question": "What does DOE optimize?",
+          "options": ["Daily output efficiency", "Design of experiments"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 4,
+          "bayName": "Bead Winding",
+          "question": "What does GMP ensure?",
+          "options": ["Good manufacturing practices", "General maintenance procedures"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 5,
+          "bayName": "Tyre Building",
+          "question": "What does FTY measure?",
+          "options": ["Factory throughput yearly", "First time yield"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "question": "What does CPK indicate?",
+          "options": ["Process capability", "Curing pressure kilowatts"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 7,
+          "bayName": "Visual Inspection",
+          "question": "What does AQL define?",
+          "options": ["Advanced quality learning", "Acceptable quality level"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "question": "What does NDT stand for?",
+          "options": ["Non-destructive testing", "New data tracking"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 9,
+          "bayName": "Warehouse & Dispatch",
+          "question": "What does SKU identify?",
+          "options": ["Safety knowledge upgrade", "Stock keeping unit"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 10,
+          "bayName": "Control Room & QMS",
+          "question": "What does ISO certify?",
+          "options": ["Quality standards", "Internal safety operations"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "setId": 4,
+      "setName": "Basics Delta",
+      "questions": [
+        {
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "question": "What does MRO supply?",
+          "options": ["Monthly raw orders", "Maintenance materials"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 2,
+          "bayName": "Extrusion",
+          "question": "What does SMED reduce?",
+          "options": ["Setup time", "Safety management errors"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 3,
+          "bayName": "Calendering",
+          "question": "What does VSM visualize?",
+          "options": ["Visual safety map", "Value stream"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 4,
+          "bayName": "Bead Winding",
+          "question": "What does Poka-Yoke prevent?",
+          "options": ["Errors", "Power outages"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 5,
+          "bayName": "Tyre Building",
+          "question": "What does Kaizen promote?",
+          "options": ["Key inventory zones", "Continuous improvement"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "question": "What does HMI enable?",
+          "options": ["Human machine interface", "Heat management indicator"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 7,
+          "bayName": "Visual Inspection",
+          "question": "What does UAT verify?",
+          "options": ["Uniformity assessment test", "User acceptance"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "question": "What does COA certify?",
+          "options": ["Certificate of analysis", "Critical operation alert"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 9,
+          "bayName": "Warehouse & Dispatch",
+          "question": "What does LTL shipping use?",
+          "options": ["Local transport line", "Less than truckload"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 10,
+          "bayName": "Control Room & QMS",
+          "question": "What does KRA define?",
+          "options": ["Key result areas", "Knowledge record archive"],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "setId": 5,
+      "setName": "Basics Epsilon",
+      "questions": [
+        {
+          "bayId": 1,
+          "bayName": "Raw Material & Mixing",
+          "question": "What does ABC categorize?",
+          "options": ["Annual batch count", "Inventory importance"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 2,
+          "bayName": "Extrusion",
+          "question": "What does MTD track?",
+          "options": ["Month to date", "Machine temperature data"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 3,
+          "bayName": "Calendering",
+          "question": "What does TQM aim for?",
+          "options": ["Technical qualification metric", "Total quality management"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 4,
+          "bayName": "Bead Winding",
+          "question": "What does WCM achieve?",
+          "options": ["World class manufacturing", "Wire control method"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 5,
+          "bayName": "Tyre Building",
+          "question": "What does GT measure?",
+          "options": ["General throughput", "Green tyre quality"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 6,
+          "bayName": "Curing & Moulds",
+          "question": "What does CNC control?",
+          "options": ["Computer numerical machines", "Curing node capacity"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 7,
+          "bayName": "Visual Inspection",
+          "question": "What does QC perform?",
+          "options": ["Quick counting", "Quality control checks"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 8,
+          "bayName": "X-Ray & Uniformity Lab",
+          "question": "What does UT use?",
+          "options": ["Ultrasonic testing", "Uniformity threshold"],
+          "correctIndex": 0
+        },
+        {
+          "bayId": 9,
+          "bayName": "Warehouse & Dispatch",
+          "question": "What does WMS manage?",
+          "options": ["Weekly material schedule", "Warehouse operations"],
+          "correctIndex": 1
+        },
+        {
+          "bayId": 10,
+          "bayName": "Control Room & QMS",
+          "question": "What does PDCA cycle through?",
+          "options": ["Plan Do Check Act", "Production data collection analysis"],
+          "correctIndex": 0
+        }
+      ]
+    }
+  ]
+}
